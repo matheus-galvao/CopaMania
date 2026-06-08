@@ -1,0 +1,989 @@
+/* =============================================
+   style.css — Copa Mania
+   Projeto escolar | HTML + CSS + JavaScript
+   Design: editorial, dourado, impactante
+   ============================================= */
+
+/* ----- RESET ----- */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ----- FONTES ----- */
+/* Bebas Neue = títulos grandes e impactantes  */
+/* Nunito = corpo de texto, legível e amigável */
+
+/* ----- VARIÁVEIS — TEMA CLARO ----- */
+:root {
+  --bg: #fafaf8;
+  --bg2: #f0ede6;
+  --bg-escura: #0d1117;
+  --bg-escura2: #161b22;
+  --texto: #1a1a1a;
+  --texto2: #555;
+  --ouro: #c9a84c;
+  --ouro-claro: #f0d080;
+  --ouro-escuro: #8a6820;
+  --branco: #ffffff;
+  --borda: rgba(0,0,0,0.1);
+  --sombra: 0 4px 24px rgba(0,0,0,0.08);
+  --sombra-forte: 0 8px 40px rgba(0,0,0,0.15);
+  --raio: 12px;
+  --raio-grande: 20px;
+  --transicao: 0.3s ease;
+}
+
+/* ----- VARIÁVEIS — TEMA ESCURO ----- */
+[data-tema="escuro"] {
+  --bg: #0d1117;
+  --bg2: #161b22;
+  --bg-escura: #010409;
+  --bg-escura2: #0d1117;
+  --texto: #e6edf3;
+  --texto2: #8b949e;
+  --ouro: #d4a853;
+  --ouro-claro: #f0d080;
+  --borda: rgba(255,255,255,0.1);
+  --sombra: 0 4px 24px rgba(0,0,0,0.4);
+  --sombra-forte: 0 8px 40px rgba(0,0,0,0.6);
+}
+
+/* ----- BODY ----- */
+body {
+  font-family: 'Nunito', sans-serif;
+  background-color: var(--bg);
+  color: var(--texto);
+  line-height: 1.7;
+  transition: background-color var(--transicao), color var(--transicao);
+}
+
+/* ----- CONTAINER ----- */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* =============================================
+   CABEÇALHO
+   ============================================= */
+#cabecalho {
+  background-color: var(--bg-escura);
+  padding: 14px 0;
+  position: sticky;
+  top: 0;
+  z-index: 200;
+  border-bottom: 1px solid rgba(201, 168, 76, 0.3);
+  transition: background-color var(--transicao);
+}
+
+.cabecalho-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+/* Logo */
+.logo {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.8rem;
+  color: #fff;
+  letter-spacing: 2px;
+  text-decoration: none;
+}
+
+.logo span {
+  color: var(--ouro);
+}
+
+/* Menu */
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.menu a {
+  color: rgba(255,255,255,0.7);
+  text-decoration: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: color var(--transicao), background-color var(--transicao);
+}
+
+.menu a:hover,
+.menu a.ativo {
+  color: var(--ouro);
+  background-color: rgba(201, 168, 76, 0.1);
+}
+
+/* Botão tema */
+#btn-tema {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.2);
+  color: white;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color var(--transicao);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#btn-tema:hover {
+  background: rgba(255,255,255,0.18);
+}
+
+/* =============================================
+   HERO
+   ============================================= */
+.hero {
+  position: relative;
+  background-color: var(--bg-escura);
+  color: white;
+  padding: 100px 0 80px;
+  overflow: hidden;
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+}
+
+/* Fundo decorativo: padrão de losangos */
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background-image:
+    repeating-linear-gradient(
+      45deg,
+      rgba(201,168,76,0.04) 0px,
+      rgba(201,168,76,0.04) 1px,
+      transparent 1px,
+      transparent 40px
+    ),
+    repeating-linear-gradient(
+      -45deg,
+      rgba(201,168,76,0.04) 0px,
+      rgba(201,168,76,0.04) 1px,
+      transparent 1px,
+      transparent 40px
+    );
+  pointer-events: none;
+}
+
+.hero-conteudo {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-sub {
+  font-size: 0.9rem;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--ouro);
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+.hero-titulo {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(3.5rem, 10vw, 7rem);
+  line-height: 0.95;
+  letter-spacing: 2px;
+  color: white;
+  margin-bottom: 24px;
+}
+
+/* Destaque dourado na primeira linha */
+.hero-titulo::first-line {
+  color: var(--ouro-claro);
+}
+
+.hero-desc {
+  font-size: 1.1rem;
+  color: rgba(255,255,255,0.65);
+  margin-bottom: 36px;
+  max-width: 460px;
+}
+
+/* Botões da hero */
+.hero-botoes {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 60px;
+}
+
+.btn-ouro {
+  background-color: var(--ouro);
+  color: #0d1117;
+  border: none;
+  padding: 13px 28px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  font-family: 'Nunito', sans-serif;
+  border-radius: 8px;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  transition: transform 0.2s, box-shadow 0.2s, background-color 0.2s;
+}
+
+.btn-ouro:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(201,168,76,0.4);
+  background-color: var(--ouro-claro);
+}
+
+.btn-ouro:active {
+  transform: scale(0.97);
+}
+
+.btn-fantasma {
+  background: transparent;
+  color: white;
+  border: 1.5px solid rgba(255,255,255,0.35);
+  padding: 13px 28px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  font-family: 'Nunito', sans-serif;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: border-color 0.2s, color 0.2s;
+}
+
+.btn-fantasma:hover {
+  border-color: var(--ouro);
+  color: var(--ouro);
+}
+
+/* Números da hero */
+.hero-numeros {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  padding-top: 40px;
+}
+
+.hero-num {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.num-valor {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 2.6rem;
+  color: var(--ouro);
+  letter-spacing: 1px;
+  line-height: 1;
+}
+
+.num-label {
+  font-size: 0.75rem;
+  color: rgba(255,255,255,0.45);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* =============================================
+   SEÇÕES GERAIS
+   ============================================= */
+.secao {
+  padding: 90px 0;
+}
+
+.secao-escura {
+  background-color: var(--bg-escura);
+  color: white;
+}
+
+.secao-escura .secao-sub {
+  color: rgba(255,255,255,0.5);
+}
+
+/* Topo de seção */
+.secao-topo {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.secao-tag {
+  display: inline-block;
+  background-color: rgba(201,168,76,0.15);
+  color: var(--ouro);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  padding: 5px 14px;
+  border-radius: 20px;
+  margin-bottom: 12px;
+}
+
+.secao-topo h2 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  letter-spacing: 2px;
+  color: var(--texto);
+  margin-bottom: 8px;
+}
+
+.secao-escura .secao-topo h2 {
+  color: white;
+}
+
+.secao-sub {
+  color: var(--texto2);
+  font-size: 1rem;
+}
+
+/* =============================================
+   LINHA DO TEMPO
+   ============================================= */
+.linha-do-tempo {
+  position: relative;
+  padding: 0 0 20px;
+}
+
+/* Linha vertical central */
+.linha-do-tempo::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(to bottom, var(--ouro), transparent);
+  transform: translateX(-50%);
+}
+
+.evento {
+  display: grid;
+  grid-template-columns: 1fr 48px 1fr;
+  gap: 0;
+  margin-bottom: 48px;
+  align-items: start;
+}
+
+/* Eventos à direita: texto no lado direito */
+.evento-direita {
+  direction: rtl;
+}
+
+.evento-direita .evento-card {
+  direction: ltr;
+}
+
+.evento-ano {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 2rem;
+  color: var(--ouro);
+  letter-spacing: 2px;
+  text-align: right;
+  padding-right: 20px;
+  padding-top: 2px;
+}
+
+.evento-direita .evento-ano {
+  text-align: left;
+  padding-right: 0;
+  padding-left: 20px;
+}
+
+.evento-linha {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 8px;
+}
+
+.evento-linha::before {
+  content: '';
+  display: block;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background-color: var(--ouro);
+  border: 3px solid var(--bg);
+  outline: 2px solid var(--ouro);
+  flex-shrink: 0;
+}
+
+.evento-card {
+  background-color: var(--branco);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  padding: 20px 24px;
+  box-shadow: var(--sombra);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+[data-tema="escuro"] .evento-card {
+  background-color: var(--bg2);
+}
+
+.evento-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--sombra-forte);
+}
+
+.evento-card h3 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: var(--ouro-escuro);
+}
+
+[data-tema="escuro"] .evento-card h3 {
+  color: var(--ouro-claro);
+}
+
+.evento-card p {
+  font-size: 0.92rem;
+  color: var(--texto2);
+  line-height: 1.6;
+}
+
+/* =============================================
+   CAMPEÕES
+   ============================================= */
+.campeoes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.campeon-card {
+  background-color: var(--bg-escura2);
+  border: 1px solid rgba(255,255,255,0.07);
+  border-radius: var(--raio);
+  padding: 24px 16px;
+  text-align: center;
+  cursor: pointer;
+  position: relative;
+  transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+  overflow: hidden;
+}
+
+.campeon-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(201,168,76,0.05), transparent);
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.campeon-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(201,168,76,0.4);
+  box-shadow: 0 8px 30px rgba(201,168,76,0.15);
+}
+
+.campeon-card:hover::before {
+  opacity: 1;
+}
+
+.campeon-card.destaque {
+  border-color: rgba(201,168,76,0.5);
+  background: linear-gradient(135deg, rgba(201,168,76,0.08), var(--bg-escura2));
+}
+
+.campeon-flag {
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+  line-height: 1;
+}
+
+.campeon-info h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 8px;
+}
+
+.campeon-titulos {
+  display: flex;
+  justify-content: center;
+  gap: 3px;
+  margin-bottom: 6px;
+  flex-wrap: wrap;
+}
+
+.trofeu {
+  font-size: 1rem;
+}
+
+.campeon-num {
+  font-size: 0.8rem;
+  color: var(--ouro);
+  font-weight: 700;
+}
+
+.campeon-badge {
+  display: inline-block;
+  background-color: var(--ouro);
+  color: #0d1117;
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 20px;
+  margin-top: 8px;
+  letter-spacing: 0.5px;
+}
+
+/* Painel de detalhes */
+.painel-campeon {
+  background-color: var(--bg-escura2);
+  border: 1px solid rgba(201,168,76,0.3);
+  border-radius: var(--raio-grande);
+  padding: 32px;
+  margin-top: 16px;
+  position: relative;
+  animation: aparecer 0.3s ease;
+}
+
+.fechar-painel {
+  position: absolute;
+  top: 16px;
+  right: 20px;
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.2);
+  color: rgba(255,255,255,0.6);
+  padding: 5px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-family: 'Nunito', sans-serif;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.fechar-painel:hover {
+  color: white;
+  border-color: rgba(255,255,255,0.5);
+}
+
+#painel-conteudo h3 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 2rem;
+  color: var(--ouro);
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+#painel-conteudo p {
+  color: rgba(255,255,255,0.75);
+  line-height: 1.7;
+  font-size: 0.95rem;
+}
+
+#painel-conteudo .anos-lista {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+}
+
+#painel-conteudo .ano-pill {
+  background-color: rgba(201,168,76,0.15);
+  color: var(--ouro);
+  padding: 5px 14px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  border: 1px solid rgba(201,168,76,0.3);
+}
+
+/* =============================================
+   RECORDES
+   ============================================= */
+.recordes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.recorde-card {
+  background-color: var(--branco);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  box-shadow: var(--sombra);
+  transition: transform 0.2s, box-shadow 0.2s;
+  border-left: 4px solid var(--ouro);
+}
+
+[data-tema="escuro"] .recorde-card {
+  background-color: var(--bg2);
+}
+
+.recorde-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--sombra-forte);
+}
+
+.recorde-icone {
+  font-size: 1.8rem;
+  line-height: 1;
+}
+
+.recorde-numero {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 2.2rem;
+  color: var(--ouro-escuro);
+  letter-spacing: 1px;
+  line-height: 1;
+}
+
+[data-tema="escuro"] .recorde-numero {
+  color: var(--ouro-claro);
+}
+
+.recorde-titulo {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--texto);
+}
+
+.recorde-desc {
+  font-size: 0.88rem;
+  color: var(--texto2);
+  line-height: 1.5;
+}
+
+/* =============================================
+   QUIZ
+   ============================================= */
+.quiz-container {
+  max-width: 640px;
+  margin: 0 auto;
+  background-color: var(--bg-escura2);
+  border: 1px solid rgba(201,168,76,0.2);
+  border-radius: var(--raio-grande);
+  padding: 36px;
+}
+
+.quiz-placar {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 28px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  font-size: 0.88rem;
+  color: rgba(255,255,255,0.5);
+}
+
+.quiz-placar strong {
+  color: var(--ouro);
+  font-size: 1.1rem;
+}
+
+.quiz-texto {
+  font-size: 1.15rem;
+  color: white;
+  font-weight: 600;
+  margin-bottom: 24px;
+  min-height: 56px;
+  line-height: 1.5;
+}
+
+.quiz-opcoes {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.quiz-opcoes button {
+  background-color: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.12);
+  color: rgba(255,255,255,0.85);
+  border-radius: 8px;
+  padding: 12px 18px;
+  text-align: left;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 600;
+  transition: background-color 0.15s, border-color 0.15s;
+}
+
+.quiz-opcoes button:hover:not(:disabled) {
+  background-color: rgba(201,168,76,0.1);
+  border-color: rgba(201,168,76,0.4);
+  color: white;
+}
+
+.opcao-certa {
+  background-color: rgba(46,160,67,0.2) !important;
+  border-color: #2ea043 !important;
+  color: #7ee787 !important;
+}
+
+.opcao-errada {
+  background-color: rgba(248,81,73,0.2) !important;
+  border-color: #f85149 !important;
+  color: #ff7b72 !important;
+}
+
+.quiz-feedback {
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.quiz-feedback.certo {
+  background-color: rgba(46,160,67,0.15);
+  border: 1px solid rgba(46,160,67,0.3);
+  color: #7ee787;
+}
+
+.quiz-feedback.errado {
+  background-color: rgba(248,81,73,0.15);
+  border: 1px solid rgba(248,81,73,0.3);
+  color: #ff7b72;
+}
+
+.quiz-botoes {
+  margin-top: 8px;
+  text-align: center;
+}
+
+/* =============================================
+   CONTATO
+   ============================================= */
+.contato-grid {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.contato-info {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.info-item {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.info-icone {
+  font-size: 1.5rem;
+  line-height: 1.4;
+  flex-shrink: 0;
+}
+
+.info-item strong {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin-bottom: 2px;
+  color: var(--texto);
+}
+
+.info-item p {
+  font-size: 0.9rem;
+  color: var(--texto2);
+}
+
+/* Formulário */
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.campo label {
+  display: block;
+  font-size: 0.88rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: var(--texto);
+  letter-spacing: 0.3px;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1.5px solid var(--borda);
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-family: 'Nunito', sans-serif;
+  background-color: var(--bg);
+  color: var(--texto);
+  transition: border-color 0.2s;
+}
+
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+  outline: none;
+  border-color: var(--ouro);
+}
+
+.msg-ok {
+  text-align: center;
+  margin-top: 24px;
+  padding: 18px;
+  background-color: rgba(46,160,67,0.1);
+  border: 1px solid rgba(46,160,67,0.3);
+  border-radius: 10px;
+  color: #2ea043;
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+[data-tema="escuro"] .msg-ok {
+  color: #7ee787;
+}
+
+/* =============================================
+   RODAPÉ
+   ============================================= */
+footer {
+  background-color: var(--bg-escura);
+  color: rgba(255,255,255,0.5);
+  padding: 40px 0;
+  border-top: 1px solid rgba(201,168,76,0.2);
+}
+
+.footer-inner {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+}
+
+.logo-footer {
+  font-size: 1.4rem;
+  margin-bottom: 4px;
+}
+
+footer p {
+  font-size: 0.88rem;
+}
+
+/* =============================================
+   UTILITÁRIOS
+   ============================================= */
+.oculto {
+  display: none !important;
+}
+
+/* =============================================
+   ANIMAÇÕES
+   ============================================= */
+@keyframes aparecer {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Entrada das seções ao carregar */
+.secao,
+.hero-conteudo {
+  animation: aparecer 0.6s ease both;
+}
+
+/* =============================================
+   RESPONSIVIDADE
+   ============================================= */
+@media (max-width: 900px) {
+  .hero-numeros {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .linha-do-tempo::before {
+    left: 24px;
+  }
+
+  .evento,
+  .evento-direita {
+    grid-template-columns: 48px 1fr;
+    direction: ltr;
+  }
+
+  .evento-ano {
+    display: none;
+  }
+
+  .contato-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero {
+    padding: 70px 0 60px;
+    min-height: auto;
+  }
+
+  .hero-titulo {
+    font-size: 3.2rem;
+  }
+
+  .hero-numeros {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  .cabecalho-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .menu a {
+    padding: 5px 10px;
+    font-size: 0.82rem;
+  }
+
+  .quiz-container {
+    padding: 24px 18px;
+  }
+
+  .quiz-placar {
+    flex-direction: column;
+    gap: 4px;
+    font-size: 0.82rem;
+  }
+
+  .campeoes-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 400px) {
+  .hero-botoes {
+    flex-direction: column;
+  }
+
+  .btn-ouro,
+  .btn-fantasma {
+    width: 100%;
+    text-align: center;
+  }
+}
