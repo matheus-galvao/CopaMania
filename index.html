@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="pt-br" data-tema="claro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Copa Mania – História da Copa do Mundo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== CABEÇALHO ========== -->
+  <header id="cabecalho">
+    <div class="container cabecalho-inner">
+      <div class="logo">🏆 Copa<span>Mania</span></div>
+
+      <nav>
+        <ul class="menu">
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#historia">História</a></li>
+          <li><a href="#campeoes">Campeões</a></li>
+          <li><a href="#recordes">Recordes</a></li>
+          <li><a href="#quiz">Quiz</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <button id="btn-tema" onclick="alternarTema()">🌙</button>
+    </div>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section id="inicio" class="hero">
+    <div class="hero-bg"></div>
+    <div class="container hero-conteudo">
+      <p class="hero-sub">Bem-vindo à</p>
+      <h1 class="hero-titulo">Copa do Mundo <br/>FIFA</h1>
+      <p class="hero-desc">O maior evento esportivo do planeta.<br/>Realizado a cada 4 anos desde 1930.</p>
+      <div class="hero-botoes">
+        <button class="btn-ouro" onclick="rolar('historia')">Explorar história</button>
+        <button class="btn-fantasma" onclick="rolar('campeoes')">Ver campeões</button>
+      </div>
+      <div class="hero-numeros">
+        <div class="hero-num">
+          <span class="num-valor" data-alvo="22">0</span>
+          <span class="num-label">Edições</span>
+        </div>
+        <div class="hero-num">
+          <span class="num-valor" data-alvo="211">0</span>
+          <span class="num-label">Países na FIFA</span>
+        </div>
+        <div class="hero-num">
+          <span class="num-valor" data-alvo="1930">0</span>
+          <span class="num-label">Primeira Copa</span>
+        </div>
+        <div class="hero-num">
+          <span class="num-valor" data-alvo="5">0</span>
+          <span class="num-label">Títulos do Brasil</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== HISTÓRIA ========== -->
+  <section id="historia" class="secao">
+    <div class="container">
+      <div class="secao-topo">
+        <span class="secao-tag">Origem</span>
+        <h2>A história da Copa</h2>
+        <p class="secao-sub">De 1930 até os dias de hoje</p>
+      </div>
+
+      <div class="linha-do-tempo">
+
+        <div class="evento">
+          <div class="evento-ano">1930</div>
+          <div class="evento-linha"></div>
+          <div class="evento-card">
+            <h3>A primeira Copa</h3>
+            <p>Realizada no <strong>Uruguai</strong>, foi a primeira edição da Copa do Mundo FIFA. 13 seleções participaram e o Uruguai sagrou-se campeão em casa, vencendo a Argentina por 4 a 2 na final.</p>
+          </div>
+        </div>
+
+        <div class="evento evento-direita">
+          <div class="evento-ano">1950</div>
+          <div class="evento-linha"></div>
+          <div class="evento-card">
+            <h3>A Copa do Brasil — e a Tragédia</h3>
+            <p>Realizada no Brasil, foi a única Copa sem final oficial (sistema de pontos). O <strong>Maracanazo</strong>: o Uruguai venceu o Brasil por 2 a 1 no Maracanã e levou o título, em uma das maiores tragédias do futebol brasileiro.</p>
+          </div>
+        </div>
+
+        <div class="evento">
+          <div class="evento-ano">1958</div>
+          <div class="evento-linha"></div>
+          <div class="evento-card">
+            <h3>Pelé e o primeiro título</h3>
+            <p>Na Suécia, o Brasil venceu sua <strong>primeira Copa do Mundo</strong>. Pelé, com apenas 17 anos, foi a grande estrela marcando 6 gols e se tornando o jogador mais jovem a fazer gol em uma final.</p>
+          </div>
+        </div>
+
+        <div class="evento evento-direita">
+          <div class="evento-ano">1970</div>
+          <div class="evento-linha"></div>
+          <div class="evento-card">
+            <h3>O Brasil tricampeão</h3>
+            <p>No México, o Brasil venceu sua <strong>terceira Copa</strong> e ficou com a taça Jules Rimet para sempre. Considerada a melhor seleção de todos os tempos, com Pelé, Rivelino, Tostão e Jairzinho.</p>
+          </div>
+        </div>
+
+        <div class="evento">
+          <div class="evento-ano">1994</div>
+          <div class="evento-linha"></div>
+          <div class="evento-card">
+            <h3>Tetracampeão!</h3>
+            <p>Nos <strong>EUA</strong>, o Brasil venceu a Copa pela 4ª vez. A final contra a Itália terminou 0 a 0 e foi decidida nos pênaltis — Roberto Baggio desperdiçou o último chute e o Brasil foi campeão.</p>
+          </div>
+        </div>
+
+        <div class="evento evento-direita">
+          <div class="evento-ano">2002</div>
+          <div class="evento-linha"></div>
+          <div class="evento-card">
+            <h3>Pentacampeão!</h3>
+            <p>Na <strong>Coreia e Japão</strong>, Ronaldo Fenômeno marcou 2 gols na final contra a Alemanha (2–0) e o Brasil conquistou o 5º título, tornando-se o único pentacampeão mundial.</p>
+          </div>
+        </div>
+
+        <div class="evento">
+          <div class="evento-ano">2014</div>
+          <div class="evento-linha"></div>
+          <div class="evento-card">
+            <h3>O Mineirazo</h3>
+            <p>Realizada no Brasil, a semifinal ficou marcada pela derrota histórica do Brasil para a Alemanha por <strong>7 a 1</strong> — o "Mineirazo". A Alemanha venceu a Argentina na final e foi tetracampeã.</p>
+          </div>
+        </div>
+
+        <div class="evento evento-direita">
+          <div class="evento-ano">2022</div>
+          <div class="evento-linha"></div>
+          <div class="evento-card">
+            <h3>Argentina tricampeã</h3>
+            <p>No <strong>Qatar</strong>, a Argentina venceu a França na final mais emocionante da história — 3 a 3 no tempo normal, com Mbappé fazendo hat-trick. A Argentina levou nos pênaltis e Messi conquistou seu primeiro título mundial.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CAMPEÕES ========== -->
+  <section id="campeoes" class="secao secao-escura">
+    <div class="container">
+      <div class="secao-topo">
+        <span class="secao-tag">Títulos</span>
+        <h2>Países campeões</h2>
+        <p class="secao-sub">Clique em um país para ver detalhes</p>
+      </div>
+
+      <div class="campeoes-grid">
+
+        <div class="campeon-card destaque" onclick="mostrarCampeon('brasil')">
+          <div class="campeon-flag">🇧🇷</div>
+          <div class="campeon-info">
+            <h3>Brasil</h3>
+            <div class="campeon-titulos">
+              <span class="trofeu">🏆</span>
+              <span class="trofeu">🏆</span>
+              <span class="trofeu">🏆</span>
+              <span class="trofeu">🏆</span>
+              <span class="trofeu">🏆</span>
+            </div>
+            <p class="campeon-num">5 títulos</p>
+          </div>
+          <span class="campeon-badge">Pentacampeão</span>
+        </div>
+
+        <div class="campeon-card" onclick="mostrarCampeon('alemanha')">
+          <div class="campeon-flag">🇩🇪</div>
+          <div class="campeon-info">
+            <h3>Alemanha</h3>
+            <div class="campeon-titulos">
+              <span class="trofeu">🏆</span>
+              <span class="trofeu">🏆</span>
+              <span class="trofeu">🏆</span>
+              <span class="trofeu">🏆</span>
+            </div>
+            <p class="campeon-num">4 títulos</p>
+          </div>
+        </div>
+
+        <div class="campeon-card" onclick="mostrarCampeon('italia')">
+          <div class="campeon-flag">🇮🇹</div>
+          <div class="campeon-info">
+            <h3>Itália</h3>
+            <div class="campeon-titulos">
+              <span class="trofeu">🏆</span>
+              <span class="trofeu">🏆</span>
+              <span class="trofeu">🏆</span>
+              <span class="trofeu">🏆</span>
+            </div>
+            <p class="campeon-num">4 títulos</p>
+          </div>
+        </div>
+
+        <div class="campeon-card" onclick="mostrarCampeon('argentina')">
+          <div class="campeon-flag">🇦🇷</div>
+          <div class="campeon-info">
+            <h3>Argentina</h3>
+            <div class="campeon-titulos">
+              <span class="trofeu">🏆</span>
+              <span class="trofeu">🏆</span>
+              <span class="trofeu">🏆</span>
+            </div>
+            <p class="campeon-num">3 títulos</p>
+          </div>
+        </div>
+
+        <div class="campeon-card" onclick="mostrarCampeon('franca')">
+          <div class="campeon-flag">🇫🇷</div>
+          <div class="campeon-info">
+            <h3>França</h3>
+            <div class="campeon-titulos">
+              <span class="trofeu">🏆</span>
+              <span class="trofeu">🏆</span>
+            </div>
+            <p class="campeon-num">2 títulos</p>
+          </div>
+        </div>
+
+        <div class="campeon-card" onclick="mostrarCampeon('uruguai')">
+          <div class="campeon-flag">🇺🇾</div>
+          <div class="campeon-info">
+            <h3>Uruguai</h3>
+            <div class="campeon-titulos">
+              <span class="trofeu">🏆</span>
+              <span class="trofeu">🏆</span>
+            </div>
+            <p class="campeon-num">2 títulos</p>
+          </div>
+        </div>
+
+        <div class="campeon-card" onclick="mostrarCampeon('espanha')">
+          <div class="campeon-flag">🇪🇸</div>
+          <div class="campeon-info">
+            <h3>Espanha</h3>
+            <div class="campeon-titulos">
+              <span class="trofeu">🏆</span>
+            </div>
+            <p class="campeon-num">1 título</p>
+          </div>
+        </div>
+
+        <div class="campeon-card" onclick="mostrarCampeon('inglaterra')">
+          <div class="campeon-flag">🏴󠁧󠁢󠁥󠁮󠁧󠁿</div>
+          <div class="campeon-info">
+            <h3>Inglaterra</h3>
+            <div class="campeon-titulos">
+              <span class="trofeu">🏆</span>
+            </div>
+            <p class="campeon-num">1 título</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Painel de detalhes -->
+      <div id="painel-campeon" class="painel-campeon oculto">
+        <button class="fechar-painel" onclick="fecharPainel()">✕ Fechar</button>
+        <div id="painel-conteudo"></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== RECORDES ========== -->
+  <section id="recordes" class="secao">
+    <div class="container">
+      <div class="secao-topo">
+        <span class="secao-tag">Números</span>
+        <h2>Recordes históricos</h2>
+        <p class="secao-sub">Os maiores números da Copa do Mundo</p>
+      </div>
+
+      <div class="recordes-grid">
+
+        <div class="recorde-card">
+          <div class="recorde-icone">⚽</div>
+          <div class="recorde-numero">16</div>
+          <div class="recorde-titulo">Gols de Miroslav Klose</div>
+          <div class="recorde-desc">Maior artilheiro da história da Copa do Mundo, jogando pela Alemanha</div>
+        </div>
+
+        <div class="recorde-card">
+          <div class="recorde-icone">🧤</div>
+          <div class="recorde-numero">5</div>
+          <div class="recorde-titulo">Copas de Gylmar</div>
+          <div class="recorde-desc">Goleiro brasileiro que mais participou de Copas do Mundo (1954–1966)</div>
+        </div>
+
+        <div class="recorde-card">
+          <div class="recorde-icone">🏟️</div>
+          <div class="recorde-numero">199.854</div>
+          <div class="recorde-titulo">Maior público</div>
+          <div class="recorde-desc">Brasil x Uruguai em 1950 no Maracanã — o maior público da história</div>
+        </div>
+
+        <div class="recorde-card">
+          <div class="recorde-icone">⚡</div>
+          <div class="recorde-numero">11s</div>
+          <div class="recorde-titulo">Gol mais rápido</div>
+          <div class="recorde-desc">Marcado por Hakan Şükür (Turquia) contra a Coreia do Sul em 2002</div>
+        </div>
+
+        <div class="recorde-card">
+          <div class="recorde-icone">😢</div>
+          <div class="recorde-numero">7x1</div>
+          <div class="recorde-titulo">Maior goleada em semifinal</div>
+          <div class="recorde-desc">Alemanha 7 x 1 Brasil em 2014 — o Mineirazo que o Brasil nunca esquece</div>
+        </div>
+
+        <div class="recorde-card">
+          <div class="recorde-icone">👑</div>
+          <div class="recorde-numero">17 anos</div>
+          <div class="recorde-titulo">Pelé campeão mais jovem</div>
+          <div class="recorde-desc">Pelé ganhou a Copa de 1958 com apenas 17 anos, 249 dias de idade</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== QUIZ ========== -->
+  <section id="quiz" class="secao secao-escura">
+    <div class="container">
+      <div class="secao-topo">
+        <span class="secao-tag">Teste</span>
+        <h2>Quiz da Copa</h2>
+        <p class="secao-sub">Você é craque em história das Copas?</p>
+      </div>
+
+      <div class="quiz-container">
+        <div class="quiz-placar">
+          <span>Acertos: <strong id="acertos">0</strong></span>
+          <span>Erros: <strong id="erros">0</strong></span>
+          <span>Pergunta: <strong id="num-pergunta">0</strong>/8</span>
+        </div>
+
+        <div id="quiz-corpo">
+          <p id="quiz-texto" class="quiz-texto">Pronto para o desafio? Clique em "Começar"!</p>
+          <div id="quiz-opcoes" class="quiz-opcoes"></div>
+          <div id="quiz-feedback" class="quiz-feedback oculto"></div>
+        </div>
+
+        <div class="quiz-botoes">
+          <button class="btn-ouro" id="btn-quiz" onclick="gerenciarQuiz()">Começar ▶</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTATO ========== -->
+  <section id="contato" class="secao">
+    <div class="container">
+      <div class="secao-topo">
+        <span class="secao-tag">Fale conosco</span>
+        <h2>Contato</h2>
+        <p class="secao-sub">Tem uma sugestão, correção ou curiosidade? Manda pra gente!</p>
+      </div>
+
+      <div class="contato-grid">
+        <div class="contato-info">
+          <div class="info-item">
+            <span class="info-icone">📧</span>
+            <div>
+              <strong>E-mail</strong>
+              <p>copamaniabr@email.com</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-icone">📍</span>
+            <div>
+              <strong>Localização</strong>
+              <p>Brasil 🇧🇷</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-icone">🎓</span>
+            <div>
+              <strong>Projeto</strong>
+              <p>Atividade escolar — IA Generativa</p>
+            </div>
+          </div>
+        </div>
+
+        <form class="formulario" id="form-contato" onsubmit="enviarForm(event)">
+          <div class="campo">
+            <label for="nome">Nome completo</label>
+            <input type="text" id="nome" placeholder="Seu nome" required />
+          </div>
+          <div class="campo">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" placeholder="seu@email.com" required />
+          </div>
+          <div class="campo">
+            <label for="assunto">Assunto</label>
+            <select id="assunto">
+              <option value="">Selecione...</option>
+              <option>Sugestão de conteúdo</option>
+              <option>Correção de informação</option>
+              <option>Curiosidade sobre Copas</option>
+              <option>Outro</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" rows="4" placeholder="Escreva aqui..." required></textarea>
+          </div>
+          <button type="submit" class="btn-ouro" style="width:100%">Enviar mensagem ✉</button>
+        </form>
+      </div>
+
+      <div id="msg-ok" class="msg-ok oculto">
+        🎉 Mensagem enviada! Obrigado pelo contato.
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== RODAPÉ ========== -->
+  <footer>
+    <div class="container footer-inner">
+      <div class="logo logo-footer">🏆 Copa<span>Mania</span></div>
+      <p>Projeto escolar — Criação de site com IA Generativa</p>
+      <p style="opacity:0.5; font-size:0.8rem; margin-top:6px">HTML • CSS • JavaScript</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
